@@ -186,7 +186,7 @@ function advanceSlide() {
 function updateSlideshow() {
   window.clearInterval(timer);
   if (!motion.matches && !document.hidden && slides.length > 1) {
-    timer = window.setInterval(advanceSlide, 1100);
+    timer = window.setInterval(advanceSlide, 5500);
   }
 }
 shuffleQueue();
