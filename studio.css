@@ -220,4 +220,7 @@ img{display:block;width:100%;object-fit:cover;filter:grayscale(1)}
 .media-studio h2,.work-studio h2,.contact-studio h2{word-spacing:.36em;letter-spacing:-.035em}
 
 .media-studio h2{word-spacing:.14em}
-.hero-name h1{word-spacing:.10em}
+.hero-name h1{word-spacing:.22em}
+
+/* Consistent spacing for section headings. */
+.studio-section h2,.studio-expertise h3{word-spacing:.22em}
