@@ -3,6 +3,7 @@ const dialog = find(".studio-dialog");
 let trigger;
 function showDetail(item, button, category) {
   trigger = button;
+  dialog.classList.toggle("photo-detail", category === "Photography");
   find("#studio-dialog-image").src = item.image;
   find("#studio-dialog-image").alt = item.alt || item.title;
   find("#studio-dialog-title").textContent = item.title;
