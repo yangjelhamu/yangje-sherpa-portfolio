@@ -67,10 +67,28 @@ function imageFor(item, alt) {
   img.loading = "lazy";
   return img;
 }
+portfolio.skills.forEach((skill) => {
+  const item = document.createElement("li");
+  item.textContent = skill;
+  find("#studio-skills-list").append(item);
+});
+portfolio.tools.forEach((group) => {
+  group.items.split(" · ").forEach((tool) => {
+    const item = document.createElement("div");
+    item.className = "tool-tile";
+    const name = document.createElement("strong");
+    name.textContent = tool;
+    const category = document.createElement("span");
+    category.textContent = group.title;
+    item.append(name, category);
+    find("#studio-tools-list").append(item);
+  });
+});
 portfolio.projects.forEach((project) => {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "studio-project";
+  if (project.title === "DubSea") button.classList.add("dubsea-project");
   const title = document.createElement("strong");
   title.textContent = project.title + " ↗";
   const category = document.createElement("small");
@@ -89,7 +107,7 @@ portfolio.studioPhotography.forEach((photo) => {
   button.addEventListener("click", () => showDetail(photo, button, "Photography"));
   find("#studio-photos").append(button);
 });
-portfolio.videos.forEach((video) => {
+portfolio.videos.filter((video) => video.projectTitle !== "Kenny G at Jazz Alley").forEach((video) => {
   const article = document.createElement("article");
   if (video.src) {
     const player = document.createElement("video");

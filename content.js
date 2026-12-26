@@ -20,7 +20,14 @@ const portfolio = {
     {title: "Content & Storytelling", description: "Create social and editorial content that adapts the message to each audience while keeping the brand voice consistent."},
     {title: "Audience Development", description: "Manage social channels and build audience relationships through relevant content, engagement, and performance insights."}
   ],
-  skills: ["Digital marketing strategy", "Campaign planning & execution", "Brand positioning", "Creative direction", "Copywriting & editorial writing", "Social media planning", "Email marketing", "Paid ad strategy", "Short-form video", "Photography & videography", "Graphic content development", "Audience development"],
+  skills: [
+    "Digital & campaign strategy",
+    "Social media & audience growth",
+    "Creative direction & brand positioning",
+    "Copywriting & editorial storytelling",
+    "Video, photography & graphic content",
+    "Email & paid advertising"
+  ],
   tools: [
     {title: "Creative", items: "DaVinci Resolve · CapCut"},
     {title: "Scheduling", items: "Loomly · Metricool"},
@@ -89,7 +96,7 @@ const portfolio = {
       title: "Jazz Is Dead",
       featured: false,
       category: "Content strategy · Independent label",
-      image: "assets/jazz-is-dead.svg",
+      image: "assets/jazz-is-dead-logo.png",
       description: "Develop and execute digital content strategies for an independent record label. My work includes archival storytelling, YouTube Shorts, release promotion, playlist curation, platform-specific copy, and content calendars across social and streaming platforms.",
       tags: ["Content strategy", "Archival storytelling", "Playlist curation", "Release promotion"],
       results: []
