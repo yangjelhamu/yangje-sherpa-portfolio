@@ -114,23 +114,19 @@ const portfolio = {
     }
   ],
   photography: [
-    {image: "assets/photo-01.jpg", title: "Guitar on stage"},
-    {image: "assets/photo-02.jpg", title: "Vocal spotlight"},
-    {image: "assets/photo-03.jpg", title: "Guitar performance"},
-    {image: "assets/photo-04.jpg", title: "Crowd moment"},
-    {image: "assets/photo-05.jpg", title: "Brass ensemble"},
-    {image: "assets/photo-06.jpg", title: "Saxophone performance"}
+    {image: "assets/photo-01.jpg", title: "The Le Jazz Est Mort North American Tour 2026"},
+    {image: "assets/photo-03.jpg", title: "Masayoshi Takanaka, London 2026"},
+    {image: "assets/photo-04.jpg", title: "The Blind Boys of Alabama, 2025"},
+    {image: "assets/photo-05.jpg", title: "Emmet Cohen Trio, 2026"},
+    {image: "assets/photo-06.jpg", title: "The Cookers, 2025"}
   ],
   // Editorial gallery uses the supplied originals in place of the PDF crops.
   studioPhotography: [
-    {image: "assets/studio-photo-04.jpg", title: "Guitar on stage", alt: "Guitarist raising a hand during a live performance"},
-    {image: "assets/studio-photo-06.jpg", title: "Vocal spotlight", alt: "Singer holding a microphone under colorful stage lights"},
-    {image: "assets/studio-photo-05.jpg", title: "Guitar performance", alt: "Guitarist in a red suit performing in front of an audience"},
-    {image: "assets/studio-photo-02.jpg", title: "Crowd moment", alt: "Audience raising their hands during a performance"},
-    {image: "assets/studio-photo-08.jpg", title: "Brass ensemble", alt: "Jazz ensemble with trumpet, saxophone, bass and drums"},
-    {image: "assets/studio-photo-01.jpg", title: "Trombone on stage", alt: "Trombone player beside other musicians on stage"},
-    {image: "assets/studio-photo-03.jpg", title: "Band performance", alt: "Musicians playing together on a dark stage"},
-    {image: "assets/studio-photo-07.jpg", title: "Bass and vocals", alt: "Bassist singing into a microphone under purple lighting"},
-    {image: "assets/photo-06.jpg", title: "Saxophone performance", alt: "Two saxophone players on stage"}
+    {image: "assets/studio-photo-04.jpg", title: "The Le Jazz Est Mort North American Tour 2026", alt: "Guitarist raising a hand during a live performance"},
+    {image: "assets/studio-photo-05.jpg", title: "Masayoshi Takanaka, London 2026", alt: "Guitarist in a red suit performing in front of an audience"},
+    {image: "assets/studio-photo-02.jpg", title: "The Blind Boys of Alabama, 2025", alt: "Audience raising their hands during a performance"},
+    {image: "assets/studio-photo-08.jpg", title: "Emmet Cohen Trio, 2026", alt: "Jazz ensemble with trumpet, saxophone, bass and drums"},
+    {image: "assets/studio-photo-07.jpg", title: "Adrian Younge, 2026", alt: "Bassist singing into a microphone under purple lighting"},
+    {image: "assets/photo-06.jpg", title: "The Cookers, 2025", alt: "Two saxophone players on stage"}
   ]
 };

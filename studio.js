@@ -53,6 +53,12 @@ portfolio.expertise.forEach((item, index) => {
   article.append(title, p);
   find("#studio-expertise").append(article);
 });
+function framedImage(item, alt) {
+  const frame = document.createElement("picture");
+  frame.className = "photo-frame";
+  frame.append(imageFor(item, alt));
+  return frame;
+}
 function imageFor(item, alt) {
   const img = document.createElement("img");
   img.src = item.image;
@@ -68,7 +74,7 @@ portfolio.projects.forEach((project) => {
   title.textContent = project.title + " ↗";
   const category = document.createElement("small");
   category.textContent = project.category;
-  button.append(imageFor(project, ""), title, category);
+  button.append(framedImage(project, ""), title, category);
   button.addEventListener("click", () => showDetail(project, button));
   find("#studio-projects").append(button);
 });
@@ -78,7 +84,7 @@ portfolio.studioPhotography.forEach((photo) => {
   button.className = "studio-photo";
   const title = document.createElement("span");
   title.textContent = photo.title;
-  button.append(imageFor(photo), title);
+  button.append(framedImage(photo), title);
   button.addEventListener("click", () => showDetail(photo, button, "Photography"));
   find("#studio-photos").append(button);
 });

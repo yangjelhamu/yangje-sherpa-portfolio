@@ -40,7 +40,10 @@ photos.forEach((photo, index) => {
   const number = document.createElement("span");
   number.textContent = String(index + 1).padStart(2, "0");
   caption.append(title, number);
-  button.append(img, caption);
+  const frame = document.createElement("picture");
+  frame.className = "photo-frame";
+  frame.append(img);
+  button.append(frame, caption);
   button.addEventListener("click", () => openPhoto(index, button));
   grid.append(button);
 });
