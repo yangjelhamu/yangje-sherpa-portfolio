@@ -252,17 +252,20 @@ img{display:block;width:100%;object-fit:cover;filter:grayscale(1)}
  .skills-copy{grid-row:1}
 }
 
-/* Seattle skyline blended into the DubSea cover. */
-.dubsea-project .photo-frame{position:relative;isolation:isolate}
-.dubsea-project .photo-frame::after{
- content:"";position:absolute;inset:0;pointer-events:none;
- left:30%;background:url("assets/seattle-night.jpg") center center / cover no-repeat;
- opacity:.62;mix-blend-mode:multiply;
- mask-image:linear-gradient(to right,transparent 0%,#000 48%);
+/* DubSea logo with the Seattle skyline blended behind it. */
+.dubsea-project .photo-frame{position:relative;isolation:isolate;background:#080909}
+.dubsea-project .photo-frame::before{
+ content:"";position:absolute;inset:0 0 0 30%;pointer-events:none;
+ background:url("assets/seattle-night.jpg") center center / cover no-repeat;
+ opacity:.65;mask-image:linear-gradient(to right,transparent 0%,#000 48%);
 }
-
+.dubsea-project .photo-frame img{
+ position:relative;object-fit:contain;background:transparent;
+ mix-blend-mode:screen;filter:grayscale(1) brightness(.92);
+}
+.dubsea-project:hover .photo-frame img{filter:grayscale(1) brightness(1)}
 /* Muted monochrome treatment for the Jazz Is Dead cover. */
-.studio-project .photo-frame:has(img[src$="jazz-is-dead-logo.png"]){background:linear-gradient(135deg,#292b28,#111310)}
+.studio-project .photo-frame:has(img[src$="jazz-is-dead-logo.png"]){background:#1c1e1b}
 .studio-project img[src$="jazz-is-dead-logo.png"],
 .studio-project:hover img[src$="jazz-is-dead-logo.png"]{
  object-fit:contain;background:transparent;
@@ -283,3 +286,19 @@ img{display:block;width:100%;object-fit:cover;filter:grayscale(1)}
 
 .contact-art{background:transparent}
 .contact-art img{aspect-ratio:auto;object-fit:contain}
+
+
+.studio-project img[src$="kenny-jazz-alley.jpg"]{object-fit:cover}
+
+
+/* Reveal the original black-on-white logo on hover and keyboard focus. */
+@media(hover:hover){
+ .studio-project:hover .photo-frame:has(img[src$="jazz-is-dead-logo.png"]){background:#f8f8f8}
+ .studio-project:hover img[src$="jazz-is-dead-logo.png"]{
+  filter:grayscale(1) brightness(1);mix-blend-mode:normal;background:#f8f8f8;
+ }
+}
+.studio-project:focus-visible .photo-frame:has(img[src$="jazz-is-dead-logo.png"]){background:#f8f8f8}
+.studio-project:focus-visible img[src$="jazz-is-dead-logo.png"]{
+ filter:grayscale(1) brightness(1);mix-blend-mode:normal;background:#f8f8f8;
+}

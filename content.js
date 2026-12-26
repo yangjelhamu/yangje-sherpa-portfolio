@@ -66,7 +66,7 @@ const portfolio = {
       title: "Kenny G at Jazz Alley",
       featured: true,
       category: "Social campaign · Live entertainment",
-      image: "assets/jazz-alley.svg",
+      image: "assets/kenny-jazz-alley.jpg",
       description: "Promoted Kenny G’s New Year’s Eve performances at Dimitriou’s Jazz Alley through original video and short-form social storytelling. I developed and edited promotional content, including Instagram Reels and artist interviews, to build awareness and encourage ticket sales.",
       tags: ["Campaign development", "Video production", "Artist interviews", "Instagram Reels"],
       results: [
@@ -81,7 +81,7 @@ const portfolio = {
       title: "DubSea",
       featured: true,
       category: "Editorial & social · Digital media",
-      image: "assets/dubsea.svg",
+      image: "assets/dubsea-logo.png",
       description: "Created social content and researched and wrote editorial stories about Seattle’s local music community. I managed editorial calendars and coordinated publishing across the news and music pages, helping bring emerging artists and community stories to digital audiences.",
       tags: ["Editorial writing", "Content calendars", "Social media", "Community storytelling"],
       results: [
