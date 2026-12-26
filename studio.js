@@ -30,7 +30,7 @@ find("#studio-name").textContent = portfolio.firstName + " " + portfolio.lastNam
 find("#studio-role").textContent = portfolio.role;
 find(".studio-footer span").textContent = portfolio.firstName + " " + portfolio.lastName;
 find("#studio-email").href = "mailto:" + portfolio.email;
-find("#studio-email").textContent = portfolio.email + " ↗";
+find("#studio-email").textContent = portfolio.email + "";
 portfolio.highlights.forEach((item) => {
   const el = document.createElement("div");
   const value = document.createElement("strong");
@@ -90,7 +90,7 @@ portfolio.projects.forEach((project) => {
   button.className = "studio-project";
   if (project.title === "DubSea") button.classList.add("dubsea-project");
   const title = document.createElement("strong");
-  title.textContent = project.title + " ↗";
+  title.textContent = project.title;
   const category = document.createElement("small");
   category.textContent = project.category;
   button.append(framedImage(project, ""), title, category);
@@ -142,7 +142,7 @@ portfolio.videos.filter((video) => video.projectTitle !== "Kenny G at Jazz Alley
     const button = document.createElement("button");
     button.type = "button";
     button.className = "studio-inline";
-    button.textContent = "View campaign case study ↗";
+    button.textContent = "View campaign case study";
     button.addEventListener("click", () => showDetail(project, button));
     article.append(button);
   }

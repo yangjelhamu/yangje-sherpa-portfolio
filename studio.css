@@ -316,3 +316,16 @@ img{display:block;width:100%;object-fit:cover;filter:grayscale(1)}
 /* The full gallery displays the photographs in their original colors. */
 .editorial-gallery-grid .gallery-item img,
 .editorial-photo-dialog #photo-large{filter:none}
+
+/* Smaller captions for Visual Work and the full gallery. */
+.studio-photo span,
+.editorial-gallery-grid .gallery-caption strong{
+ font-size:clamp(14px,1.15vw,18px);
+ line-height:1.4;
+}
+.editorial-gallery-grid .gallery-caption span{font-size:11px}
+
+.studio-close{width:auto;min-width:54px;padding:0 9px;font-size:12px}
+.editorial-photo-controls button{width:auto;min-width:56px;padding:0 10px;font-size:12px;border-radius:20px}
+
+.text-smile { display: inline-block; white-space: nowrap; font-family: Arial, Helvetica, sans-serif; font-variant-emoji: text; }
