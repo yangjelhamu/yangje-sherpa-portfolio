@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>Photography — Yangje Sherpa</title>
+<link rel="stylesheet" href="studio.css">
+<script src="content.js" defer></script>
+<script src="studio-gallery.js" defer></script>
+</head>
+<body class="studio studio-gallery-page">
+<a class="studio-skip" href="#gallery-grid">Skip to gallery</a>
+<header class="studio-header">
+  <a class="studio-brand" id="brand-name" href="studio.html">YS<span> / Portfolio</span></a>
+  <nav aria-label="Portfolio navigation">
+    <a href="studio.html#studio-about">About</a>
+    <a href="studio.html#studio-work">Portfolio</a>
+    <a href="studio.html#studio-media">Visual work</a>
+    <a href="studio.html#studio-contact">Get in touch</a>
+  </nav>
+</header>
+<main class="editorial-gallery">
+  <a class="studio-inline" href="studio.html#studio-media">← Back to visual work</a>
+  <div class="studio-kicker">Visual work</div>
+  <h1>Photography</h1>
+  <div class="gallery-meta"><p>Selected live performance photography.</p><span id="gallery-count"></span></div>
+  <div id="gallery-grid" class="editorial-gallery-grid"></div>
+</main>
+<footer class="studio-footer"><span id="footer-name">Yangje Sherpa</span><a href="studio.html#studio-contact">Contact ↗</a></footer>
+<dialog id="photo-dialog" class="editorial-photo-dialog" aria-labelledby="photo-title">
+  <button class="photo-close studio-close" type="button" aria-label="Close photography viewer">×</button>
+  <img id="photo-large" alt="">
+  <div class="editorial-photo-controls">
+    <button id="photo-prev" type="button" aria-label="Previous photo">←</button>
+    <div><strong id="photo-title"></strong><span id="photo-count" aria-live="polite"></span></div>
+    <button id="photo-next" type="button" aria-label="Next photo">→</button>
+  </div>
+</dialog>
+</body>
+</html>

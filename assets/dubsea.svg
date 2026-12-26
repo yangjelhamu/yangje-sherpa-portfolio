@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e0e4ff"/><stop offset="1" stop-color="#a5a6e5"/></linearGradient></defs>
+<path fill="url(#bg)" d="M0 0h900v560H0z"/>
+<g stroke="#5559a8" stroke-width="2" fill="none" opacity=".45"><path d="M480 80 C590 -30 670 220 920 20"/><path d="M480 102 C590 -5 670 238 920 44"/><path d="M480 124 C590 20 670 256 920 68"/><path d="M480 146 C590 45 670 274 920 92"/><path d="M480 168 C590 70 670 292 920 116"/><path d="M480 190 C590 95 670 310 920 140"/><path d="M480 212 C590 120 670 328 920 164"/><path d="M480 234 C590 145 670 346 920 188"/><path d="M480 256 C590 170 670 364 920 212"/><path d="M480 278 C590 195 670 382 920 236"/><path d="M480 300 C590 220 670 400 920 260"/><path d="M480 322 C590 245 670 418 920 284"/><path d="M480 344 C590 270 670 436 920 308"/><path d="M480 366 C590 295 670 454 920 332"/><path d="M480 388 C590 320 670 472 920 356"/><path d="M480 410 C590 345 670 490 920 380"/><path d="M480 432 C590 370 670 508 920 404"/><path d="M480 454 C590 395 670 526 920 428"/></g>
+<rect x="38" y="38" width="824" height="484" rx="18" fill="#25234e"/>
+<g fill="#f1eeff"><text x="72" y="83" font-family="Arial" font-size="15" letter-spacing="3">EDITORIAL &amp; SOCIAL</text>
+<text x="66" y="225" font-family="Georgia,serif" font-size="99">DubSea</text>
+<text x="72" y="276" font-family="Arial" font-size="23">Local stories. Digital audiences.</text></g>
+<path d="M72 317h756" stroke="#7771ac"/>
+<g fill="#c9c1ff" font-family="Arial"><text x="72" y="398" font-size="49" font-weight="bold">937,207</text><text x="72" y="433" font-size="19">Views</text>
+<text x="355" y="398" font-size="49" font-weight="bold">13,497</text><text x="355" y="433" font-size="19">Shares</text>
+<text x="623" y="398" font-size="49" font-weight="bold">405+</text><text x="623" y="433" font-size="19">New followers</text></g></svg>

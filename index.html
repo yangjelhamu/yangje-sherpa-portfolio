@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080909">
+<title>Yangje Sherpa — Editorial Portfolio</title>
+<link rel="stylesheet" href="studio.css">
+<script src="content.js" defer></script>
+<script src="studio.js" defer></script>
+</head>
+<body class="studio">
+<a class="studio-skip" href="#studio-work">Skip to work</a>
+<header class="studio-header">
+  <a class="studio-brand" href="#studio-home">YS<span> / Portfolio</span></a>
+  <button class="studio-menu" type="button" aria-expanded="false" aria-controls="studio-nav">Menu +</button>
+  <nav id="studio-nav" aria-label="Portfolio navigation">
+    <a href="#studio-about">About</a>
+    <a href="#studio-work">Portfolio</a>
+    <a href="#studio-services">Expertise</a>
+    <a href="#studio-media">Visual work</a>
+    <a href="#studio-contact">Get in touch</a>
+  </nav>
+</header>
+<main>
+  <section class="studio-hero" id="studio-home" aria-labelledby="studio-name">
+    <div class="hero-slideshow" aria-hidden="true"></div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-name">
+      <h1 id="studio-name">Yangje Sherpa</h1>
+      <p id="studio-role">Creative digital marketing specialist</p>
+    </div>
+  </section>
+  <section class="studio-results" aria-label="Selected marketing results" id="studio-results"></section>
+  <section class="studio-section about-studio" id="studio-about">
+    <div class="section-image"><img src="assets/yangje-about.jpg" alt="Yangje Sherpa beside a mountain lake" loading="lazy"></div>
+    <div class="section-copy">
+      <div class="studio-kicker">02 / About</div>
+      <h2>About me</h2>
+      <div id="studio-about-text"></div>
+    </div>
+  </section>
+  <section class="studio-section services-studio" id="studio-services">
+    <div class="service-visual">
+      <div class="studio-kicker">03 / Expertise</div>
+      <h2>Creative capabilities</h2>
+      <img src="assets/studio-photo-04.jpg" alt="Guitar on stage" loading="lazy">
+    </div>
+    <div id="studio-expertise" class="studio-expertise"></div>
+  </section>
+  <section class="studio-section work-studio" id="studio-work">
+    <div class="studio-kicker">04 / Portfolio</div>
+    <h2>Selected work</h2>
+    <p class="studio-lead">Campaign strategy, social content and audience development.</p>
+    <div class="studio-projects" id="studio-projects"></div>
+  </section>
+  <section class="studio-section media-studio" id="studio-media">
+    <div class="studio-kicker">Visual work</div>
+    <h2>Photos &amp; videos</h2>
+    <div id="studio-photos" class="studio-photos"></div>
+    <a class="studio-inline" href="studio-photography.html">Open full photography gallery ↗</a>
+    <div id="studio-videos" class="studio-videos"></div>
+  </section>
+  <section class="studio-section contact-studio" id="studio-contact">
+    <div class="studio-kicker">05 / Contact</div>
+    <h2>Let’s connect</h2>
+    <div class="contact-studio-grid">
+      <img src="assets/studio-photo-06.jpg" alt="Vocal performance" loading="lazy">
+      <div><p>Have a project or an idea? I’d love to hear about it.</p><a class="studio-email" id="studio-email" href="mailto:sherps.yan@gmail.com">sherps.yan@gmail.com ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer class="studio-footer"><span>Yangje Sherpa</span><a href="#studio-home">Back to top ↑</a></footer>
+<dialog class="studio-dialog" aria-labelledby="studio-dialog-title">
+  <button class="studio-close" type="button" aria-label="Close details">×</button>
+  <img id="studio-dialog-image" alt="">
+  <div class="studio-dialog-copy"><div class="studio-kicker" id="studio-dialog-category"></div><h3 id="studio-dialog-title"></h3><p id="studio-dialog-description"></p><div id="studio-dialog-results"></div></div>
+</dialog>
+</body>
+</html>
