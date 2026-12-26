@@ -214,3 +214,5 @@ img{display:block;width:100%;object-fit:cover;filter:grayscale(1)}
 
 .work-studio h2{font-size:clamp(40px,5.5vw,88px);letter-spacing:-.035em;word-spacing:.12em;line-height:1.08}
 .studio-project strong{font-size:clamp(17px,1.65vw,27px);font-weight:600;letter-spacing:0;word-spacing:.12em;line-height:1.35}
+
+.media-studio h2{word-spacing:.28em;letter-spacing:-.045em}
