@@ -16,9 +16,9 @@ const portfolio = {
     {value: "937K", label: "Views · DubSea content"}
   ],
   expertise: [
-    {title: "Campaign strategy", description: "Develop and execute digital marketing strategies shaped by audience insights, brand objectives, and performance."},
-    {title: "Content & storytelling", description: "Create social and editorial content that adapts the message to each audience while keeping the brand voice consistent."},
-    {title: "Audience development", description: "Manage social channels and build audience relationships through relevant content, engagement, and performance insights."}
+    {title: "Campaign Strategy", description: "Develop and execute digital marketing strategies shaped by audience insights, brand objectives, and performance."},
+    {title: "Content & Storytelling", description: "Create social and editorial content that adapts the message to each audience while keeping the brand voice consistent."},
+    {title: "Audience Development", description: "Manage social channels and build audience relationships through relevant content, engagement, and performance insights."}
   ],
   skills: ["Digital marketing strategy", "Campaign planning & execution", "Brand positioning", "Creative direction", "Copywriting & editorial writing", "Social media planning", "Email marketing", "Paid ad strategy", "Short-form video", "Photography & videography", "Graphic content development", "Audience development"],
   tools: [
