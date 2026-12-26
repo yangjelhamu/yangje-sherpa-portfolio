@@ -2,7 +2,7 @@
 const portfolio = {
   firstName: "Yangje",
   lastName: "Sherpa",
-  role: "Creative digital marketing specialist",
+  role: "Creative Digital Marketing Specialist",
   headline: ["Creative thinking.", "Measurable growth."],
   intro: "I’m Yangje Sherpa, a data-driven digital marketer turning audience insights into creative content and campaigns. I bring 3+ years of experience in storytelling, social strategy, and digital growth.",
   about: [
